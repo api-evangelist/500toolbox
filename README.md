@@ -64,22 +64,57 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-500Toolbox provides a suite of free online tools for images, PDFs, video, and text, offering capabilities such as compression, conversion, resizing, and editing. The platform serves both casual users and developers, featuring an API and MCP for integration into applications. Based in Lahore, Pakistan, it offers 100 free credits per month plus 200 welcome credits, with API-key authentication for access to its 30 endpoints covering PDF, image, converter, calculator, and developer utilities.
+500Toolbox provides a suite of free online tools for images, PDFs, videos, and text, offering compression, conversion, resizing, and editing capabilities. The platform operates primarily through a RESTful API and an MCP server, secured via API‑key authentication. Users receive 100 free credits per month plus an additional 200 welcome credits. Based in Lahore, Pakistan, the service targets developers needing quick file processing utilities without complex setup.
 
-**Areas:** Company · Tools · API · Free · Lahore
+**Areas:** Image Tools · PDF Tools · Video Tools · Text Tools · Developer Tools · Security Tools · Business Tools
 
 ## 500Toolbox on APIs.io
 
 Everything profiled for 500Toolbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/500toolbox/](https://apis.io/providers/500toolbox/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [500Toolbox API](https://apis.io/apis/500toolbox/500toolbox-api-2/) — API for 500Toolbox file processing utilities, offering endpoints for PDF, image, video, and text tools.
+- [500Toolbox API](https://apis.io/apis/500toolbox/500toolbox-api/) — 500Toolbox API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [500Toolbox Webhooks](https://apis.io/asyncapis/500toolbox/500toolbox-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostApiV1ToolsPingRequest](https://apis.io/schemas/500toolbox/500toolbox-post-api-v1-tools-ping-request/)
+- [PostApiV1ToolsQrGenerateRequest](https://apis.io/schemas/500toolbox/500toolbox-post-api-v1-tools-qr-generate-request/)
+- [PostApiV1ToolsSmtpTestRequest](https://apis.io/schemas/500toolbox/500toolbox-post-api-v1-tools-smtp-test-request/)
+- [PostApiV1ToolsWebScrapeRequest](https://apis.io/schemas/500toolbox/500toolbox-post-api-v1-tools-web-scrape-request/)
+- [PostHooksToolboxRequest](https://apis.io/schemas/500toolbox/500toolbox-post-hooks-toolbox-request/)
+- [PostHooksToolboxResponse](https://apis.io/schemas/500toolbox/500toolbox-post-hooks-toolbox-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [500Toolbox Context](https://apis.io/jsonld/500toolbox/500toolbox-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [500Toolbox API Rules](https://apis.io/rules/500toolbox/500toolbox-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [500Toolbox Authentication](https://apis.io/security/500toolbox/500toolbox-authentication/)
 - [500Toolbox Domain Security](https://apis.io/security/500toolbox/500toolbox-domain-security/)
 
 #### Plans and pricing (1)
@@ -103,22 +138,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.7** — emerging · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 55.2** — strong · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 73.2 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
 | Operational transparency | 16.7 |
-| Developer ergonomics | 33.3 |
+| Developer ergonomics | 45.2 |
 | Access clarity | 48.5 |
 
-**Agent readiness 22.3** — agent-aware
+**Agent readiness 39.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -127,7 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | documented (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -138,14 +173,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/500toolbox/](https://apis.io/providers/500toolbox/).
 
