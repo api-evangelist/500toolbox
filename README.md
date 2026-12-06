@@ -72,6 +72,10 @@
 
 Everything profiled for 500Toolbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/500toolbox/](https://apis.io/providers/500toolbox/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [500Toolbox API](https://apis.io/apis/500toolbox/500toolbox-api/) — The 500Toolbox API provides endpoints for PDF, image, video, and text processing utilities. Documentation is at https://www.500toolbox.com/api. No…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -133,18 +137,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 54.6** — strong · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.0 |
+| Discoverability | 56.7 |
 | Contract quality | 53.2 |
 | Contract governance | 79.1 |
-| Operational transparency | 16.7 |
+| Operational transparency | 18.4 |
 | Developer ergonomics | 51.7 |
-| Access clarity | 51.1 |
+| Access clarity | 60.0 |
 
-**Agent readiness 41.0** — agent-ready (gated down from agent-native)
+**Agent readiness 41.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,7 +161,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Event Surface Described | unknown |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -170,10 +174,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
