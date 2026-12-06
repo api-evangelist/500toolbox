@@ -64,18 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-500Toolbox provides a suite of free online tools for images, PDFs, videos, and text, offering compression, conversion, resizing, and editing capabilities. The platform operates primarily through a RESTful API and an MCP server, secured via API‑key authentication. Users receive 100 free credits per month plus an additional 200 welcome credits. Based in Lahore, Pakistan, the service targets developers needing quick file processing utilities without complex setup.
+500Toolbox provides a suite of free online tools for images, PDFs, video, and text, offering capabilities such as compression, conversion, resizing, and editing. The platform serves both casual users and developers, featuring an API and MCP for integration into applications. Based in Lahore, Pakistan, it offers free credits each month with API-key authentication for access to a range of PDF, image, converter, calculator, and developer utilities.
 
-**Areas:** Image Tools · PDF Tools · Video Tools · Text Tools · Developer Tools · Security Tools · Business Tools
+**Areas:** Company · Tools · API · Free · Lahore
 
 ## 500Toolbox on APIs.io
 
 Everything profiled for 500Toolbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/500toolbox/](https://apis.io/providers/500toolbox/)** — or go straight to one of the APIs or properties below.
-
-### APIs (2)
-
-- [500Toolbox API](https://apis.io/apis/500toolbox/500toolbox-api-2/) — API for 500Toolbox file processing utilities, offering endpoints for PDF, image, video, and text tools.
-- [500Toolbox API](https://apis.io/apis/500toolbox/500toolbox-api/) — 500Toolbox API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
@@ -138,18 +133,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.2** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 64.4 |
+| Discoverability | 55.0 |
+| Contract quality | 53.2 |
 | Contract governance | 79.1 |
 | Operational transparency | 16.7 |
-| Developer ergonomics | 45.2 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 39.1** — agent-ready (gated down from agent-native)
+**Agent readiness 41.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,7 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -173,7 +168,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
